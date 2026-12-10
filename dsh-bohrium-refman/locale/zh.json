@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "参考文献管理",
+    "description": "用 Crossref、OpenAlex、PubMed 校验元数据，一键套用任意引用样式，并导出 Zotero 与 EndNote 都能直接打开的纯元数据文献包。"
+  }
+}

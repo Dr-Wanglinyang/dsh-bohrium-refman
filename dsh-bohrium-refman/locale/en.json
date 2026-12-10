@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reference manager",
+    "description": "Verify metadata against Crossref, OpenAlex and PubMed, reformat a reference list to any citation style, and export a metadata-only pack that Zotero and EndNote both open."
+  }
+}
